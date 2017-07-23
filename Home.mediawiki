@@ -1,0 +1,4 @@
+Welcome to the BuchBot wiki!
+here is an helpful links which describes how to configured auto deployment 
+with this repository  
+https://aws.amazon.com/ru/blogs/devops/automatically-deploy-from-github-using-aws-codedeploy/
