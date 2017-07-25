@@ -8,3 +8,5 @@ https://github.com/google/google-api-python-client
 
 how to resolve python 3.5 vs python 3.6 module naming
 http://bugs.python.org/issue29578?@ok_message=issue%2029578%20title%20edited%20ok&@template=item
+
+telegramm bot api update
